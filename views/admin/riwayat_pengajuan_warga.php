@@ -1,3 +1,9 @@
+<?php
+session_start();
+require_once '../../includes/config.php';
+require_once '../../includes/functions.php';
+requireLogin();
+?>
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -11,27 +17,27 @@
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-  <link rel="stylesheet" href="assets/Css/riwayat_pengajuan_warga.css">
+  <link rel="stylesheet" href="../../assets/Css/riwayat_pengajuan_warga.css">
 </head>
 <body>
 
-<div class="container">
-
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <h2 class="logo">SipWarga!</h2>
-    <p class="role">RT/RW</p>
-
-    <ul>
-          <li class="active"><i class="fa-solid fa-house"></i> <a href="dashboard_rt.php">Beranda </a></li>
+ <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">SipWarga!</h2>
+      <div class="menu">
+        <h3>RT/RW</h3>
+        <ul>
+          <li><i class="fa-solid fa-house"></i> <a href="dashboard_rt.php">Beranda </a></li>
           <li><i class="fa-solid fa-user"></i><a href="dp_rt.php"> Profile </a></li>
           <li><i class="fa-solid fa-users"></i><a href="data_warga.php"> Data Warga </a></li>
-          <li><i class="fa-solid fa-clock-rotate-left"></i> <a href="riwayat_pengajuan_Warga.php">Riwayat pengajuan Warga</a></li>
+          <li class="active"><i class="fa-solid fa-clock-rotate-left"></i> <a href="riwayat_pengajuan_Warga.php">Riwayat pengajuan Warga</a></li>
           <li><i class="fa-solid fa-question-circle"></i> <a href="faq-warga.php">Bantuan/Faq </a></li>
           <li><i class="fa-solid fa-gear"></i> <a href="verifikasi_akun.php"> Pengaturan </a></li>
-          <li><i class="fa-solid fa-right-from-bracket"></i> <a href="landingpage.php">Keluar </a></li>
+          <li><i class="fa-solid fa-right-from-bracket"></i> <a href="../../logout.php">Keluar </a></li>
         </ul>
-  </aside>
+      </div>
+    </aside>
 
   <!-- CONTENT -->
   <main class="content">

@@ -9,6 +9,11 @@ body {
   color: #111;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 /* header (centered bubble with border) */
 #mainHeader {
   position: fixed;
@@ -43,7 +48,6 @@ nav ul {
   align-items: center;
 }
 nav a {
-  text-decoration: none;
   color: #222;
   font-weight: 500;
   font-size: 14px;
@@ -222,18 +226,18 @@ h1{
   flex-wrap: wrap;
 }
 
-.Footer > div {
+.footer div {
   flex: 1;
   min-width: 250px;
   margin-bottom: 20px;
 }
-.Footer h4 {
+.footer h4 {
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 15px;
 }
 
-.Footer p {
+.footer p {
   font-size: 0.95rem;
   line-height: 1.6;
   margin: 5px 0;

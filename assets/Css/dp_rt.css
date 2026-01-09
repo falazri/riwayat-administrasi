@@ -15,18 +15,20 @@ body {
   min-height: 100vh;
 }
 
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+
 /* Sidebar */
 .sidebar {
   width: 260px;
   background: #2f9cf4;
   color: #fff;
   padding: 25px;
-}
-
-.logo {
-  font-size: 22px;
-  font-weight: 600;
-  margin-bottom: 25px;
 }
 
 .sidebar h3 {
@@ -45,6 +47,16 @@ body {
   gap: 10px;
   align-items: center;
 }
+
+.sidebar a {
+  text-decoration: none;
+  color: #fff;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 
 .sidebar li:hover,
 .sidebar li.active {

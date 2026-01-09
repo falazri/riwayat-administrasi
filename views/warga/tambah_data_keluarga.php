@@ -1,3 +1,9 @@
+<?php
+session_start();
+require_once '../../includes/config.php';
+require_once '../../includes/functions.php';
+requireLogin();
+?>
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -8,27 +14,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="assets/Css/tambah_data_keluarga.css">
+  <link rel="stylesheet" href="../../assets/Css/tambah_data_keluarga.css">
 </head>
 <body>
 
 <div class="container">
-
-  <!-- Sidebar -->
-  <aside class="sidebar">
-    <h2 class="logo">SipWarga!</h2>
-    <h3>Warga</h3>
-
-     <ul>
-      <li><i class="fa-solid fa-house"></i> <a href="dashboard_warga.php"> Beranda </a></li>
-      <li><i class="fa-solid fa-user"></i> <a href="data_pribadi.php"> Profil</a></li>
-      <li class="active"><i class="fa-solid fa-users"></i> <a href="data_keluarga.php"> Data Keluarga</a></li>
-      <li><i class="fa-solid fa-clock-rotate-left"></i> <a href="riwayat_pengajuan.php"> pengajuan</a></li>
-      <li><i class="fa-solid fa-gear"></i> <a href="pengaturan_warga.php"> Pengaturan</a></li>
-      <li><i class="fa-solid fa-circle-question"></i><a href="faq-warga.php">FaQ</a></li>
-      <li><i class="fa-solid fa-right-from-bracket"></i> Keluar</li>
-    </ul>
-  </aside>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">SipWarga!</h2>
+      <div class="menu">
+        <h3>Warga</h3>
+        <ul>
+          <li><i class="fa-solid fa-house"></i><a href="dashboard_warga.php"> Beranda</a></li>
+          <li><i class="fa-solid fa-user"></i> <a href="data_pribadi.php">Profile</a></li>
+          <li class="active"><i class="fa-solid fa-users"></i><a href="data_keluarga.php">Data Keluarga</a></li>
+          <li><i class="fa-solid fa-clock-rotate-left"></i> <a href="riwayat_pengajuan.php">Riwayat pengajuan</a></li>
+          <li><i class="fa-solid fa-question-circle"></i> <a href="faq-warga.php">Bantuan/Faq</a></li>
+          <li><i class="fa-solid fa-gear"></i> <a href="pengaturan_warga.php">Pengaturan</a></li>
+          <li><i class="fa-solid fa-right-from-bracket"></i><a href="../../logout.php">Keluar</a></li>
+        </ul>
+      </div>
+    </aside>
 
   <!-- Content -->
   <main class="content">

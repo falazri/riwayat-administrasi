@@ -1,7 +1,11 @@
 <?php
 session_start();
+
+// Hapus semua session
 session_unset();
 session_destroy();
-header("Location: Login.php");
-exit();
+
+// Redirect ke halaman login
+header("Location: login.php");
+exit;
 ?>
